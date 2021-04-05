@@ -1,4 +1,5 @@
 **[Home](Home)**  
+**[Global Functions](Functions)**  
 
 **Documentation**
 - **[Ansikit](Ansikit)**
