@@ -1,4 +1,3 @@
 Welcome to the Hilbish wiki!
 
-There currently isn't much here besides the documentation for Hilbish libraries.
-Check out the readme for install and usage !!
+You are in a barren wasteland. A void filled with absolute nothing. Yes, there is nothing of value to you in this place.
